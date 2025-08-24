@@ -1,0 +1,166 @@
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Janvi Patel - Personal Portfolio
+  </title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+  <style>
+   html { scroll-behavior: smooth; }
+   body { font-family: 'Inter', sans-serif; }
+   .scrollbar-hide::-webkit-scrollbar { display: none; }
+   .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+ </head>
+ <body class="bg-gray-50 text-gray-800 selection:bg-indigo-400 selection:text-white">
+  <header class="bg-white shadow-md sticky top-0 z-50">
+   <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 p-6">
+    <div class="flex items-center gap-4">
+     <img alt="Portrait photo of Janvi Patel" class="w-24 h-24 rounded-full object-cover border-4 border-indigo-500 shadow-md" src="https://storage.googleapis.com/a1aa/image/6e0fc41f-103b-4b5c-bba8-193aa0914413.jpg"/>
+     <div>
+      <h1 class="text-3xl font-extrabold text-indigo-600 leading-tight">JANVI PATEL</h1>
+      <p class="text-sm text-gray-600 mt-1">DOB: 10/10/2007</p>
+     </div>
+    </div>
+    <nav class="flex flex-col sm:flex-row gap-4 text-gray-600 text-sm">
+     <a class="flex items-center gap-2 hover:text-indigo-600 transition" href="mailto:janvipatel63935@gmail.com">
+      <i class="fas fa-envelope"></i>
+      <span>janvipatel63935@gmail.com</span>
+     </a>
+     <a class="flex items-center gap-2 hover:text-indigo-600 transition" href="tel:+916393501784">
+      <i class="fas fa-phone-alt"></i>
+      <span>+91 6393501784</span>
+     </a>
+     <div class="flex items-center gap-2">
+      <i class="fas fa-map-marker-alt"></i>
+      <address class="not-italic">GTB Nagar, New Delhi – 110009</address>
+     </div>
+    </nav>
+   </div>
+  </header>
+  <main class="max-w-5xl mx-auto p-6 pb-20">
+   <section class="mb-8 border-b border-gray-300">
+    <ul class="flex overflow-x-auto scrollbar-hide gap-4 text-gray-600 font-semibold text-sm sm:text-base" id="tabs" role="tablist">
+     <li><button aria-controls="panel-education" aria-selected="true" class="py-2 px-4 rounded-t-lg border-b-4 border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-400" id="tab-education" role="tab" tabindex="0">Education</button></li>
+     <li><button aria-controls="panel-internships" aria-selected="false" class="py-2 px-4 rounded-t-lg border-b-4 border-transparent hover:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-400" id="tab-internships" role="tab" tabindex="-1">Internships</button></li>
+     <li><button aria-controls="panel-projects" aria-selected="false" class="py-2 px-4 rounded-t-lg border-b-4 border-transparent hover:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-400" id="tab-projects" role="tab" tabindex="-1">Projects</button></li>
+     <li><button aria-controls="panel-achievements" aria-selected="false" class="py-2 px-4 rounded-t-lg border-b-4 border-transparent hover:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-400" id="tab-achievements" role="tab" tabindex="-1">Achievements</button></li>
+     <li><button aria-controls="panel-positions" aria-selected="false" class="py-2 px-4 rounded-t-lg border-b-4 border-transparent hover:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-400" id="tab-positions" role="tab" tabindex="-1">Positions</button></li>
+     <li><button aria-controls="panel-interests" aria-selected="false" class="py-2 px-4 rounded-t-lg border-b-4 border-transparent hover:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-400" id="tab-interests" role="tab" tabindex="-1">Interests</button></li>
+    </ul>
+   </section>
+
+   <!-- Education -->
+   <section id="panel-education" role="tabpanel">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-8 animate-fadeIn">
+     <h2 class="text-2xl font-bold text-indigo-600 mb-4">Educational Qualifications</h2>
+     <ul class="space-y-4 text-gray-700">
+      <li><h3 class="font-semibold text-lg">Bachelor of Commerce (Bcom. Hons, Commerce)</h3><p class="italic text-sm text-gray-600">Indraprastha College for Women (University of Delhi), Pursuing</p><p>SGPA: <span class="font-semibold">8.09 (Till 1st Semester)</span></p></li>
+      <li><h3 class="font-semibold text-lg">AISSCE (Commerce)</h3><p class="italic text-sm text-gray-600">Suraj Gyan Modern Public School (Konch), 2024</p><p>Percentage: <span class="font-semibold">89.6% (448/500)</span></p></li>
+      <li><h3 class="font-semibold text-lg">AISSE</h3><p class="italic text-sm text-gray-600">Suraj Gyan Modern Public School (Konch), 2022</p><p>Percentage: <span class="font-semibold">89.8% (449/500)</span></p></li>
+      <li><h3 class="font-semibold text-lg">CUET, NTA (Delhi)</h3><p class="italic text-sm text-gray-600">2024</p><p>Percentage: <span class="font-semibold">82.5% (660/800)</span></p></li>
+     </ul>
+    </div>
+   </section>
+
+   <!-- Internships -->
+   <section hidden id="panel-internships" role="tabpanel">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-8 animate-fadeIn">
+     <h2 class="text-2xl font-bold text-indigo-600 mb-4">Internships & Live Projects</h2>
+     <ul class="space-y-6 text-gray-700">
+      <li><h3 class="font-semibold text-lg">The Sankalp Organisation <span class="text-sm text-gray-500 font-normal">(8 months, Jan 2025 – ongoing)</span></h3><p>Worked with NGO for slum communities, fundraising, drives, volunteering.</p></li>
+      <li><h3 class="font-semibold text-lg">Renu Sharma Healthcare and Educational Foundation <span class="text-sm text-gray-500 font-normal">(3 months, Feb – May 2025)</span></h3><p>HR Internship, promoted to HOD of department, collaborated with TPOs.</p></li>
+     </ul>
+    </div>
+   </section>
+
+   <!-- Projects -->
+   <section hidden id="panel-projects" role="tabpanel">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-8 animate-fadeIn">
+     <h2 class="text-2xl font-bold text-indigo-600 mb-4">Projects Undertaken</h2>
+     <ul class="space-y-4 text-gray-700">
+      <li><h3 class="font-semibold text-lg">TPO Collaboration (HR)</h3><p>Convinced TPOs to collaborate with Renu Sharma Foundation.</p></li>
+     </ul>
+    </div>
+   </section>
+
+   <!-- Achievements -->
+   <section hidden id="panel-achievements" role="tabpanel">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-8 animate-fadeIn">
+     <h2 class="text-2xl font-bold text-indigo-600 mb-4">Awards & Achievements</h2>
+     <ul class="list-disc list-inside space-y-2 text-gray-700">
+      <li>Hindustan Olympiad (2017)</li>
+      <li>OCAS Science Assessment (2016)</li>
+     </ul>
+    </div>
+   </section>
+
+   <!-- Positions -->
+   <section hidden id="panel-positions" role="tabpanel">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-8 animate-fadeIn">
+     <h2 class="text-2xl font-bold text-indigo-600 mb-4">Positions of Responsibility</h2>
+     <ul class="space-y-4 text-gray-700">
+      <li><h3 class="font-semibold text-lg">HOD [HR] (NGO – Renu Sharma Foundation, Feb–Mar 2025)</h3><p>Hired and trained more than 20 interns for HR roles.</p></li>
+     </ul>
+    </div>
+   </section>
+
+   <!-- Interests -->
+   <section hidden id="panel-interests" role="tabpanel">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-8 animate-fadeIn">
+     <h2 class="text-2xl font-bold text-indigo-600 mb-4">Other Interests & Activities</h2>
+     <ul class="list-disc list-inside space-y-2 text-gray-700">
+      <li>Preparing for RBI Grade B Exam</li>
+      <li>Passionate about learning new things</li>
+     </ul>
+    </div>
+   </section>
+  </main>
+
+  <footer class="bg-white border-t border-gray-300 py-6 mt-12">
+   <div class="max-w-5xl mx-auto px-6 text-center text-gray-600 text-sm">© 2024 Janvi Patel. All rights reserved.</div>
+  </footer>
+
+  <script>
+   const tabs = document.querySelectorAll('[role="tab"]');
+   const tabPanels = document.querySelectorAll('[role="tabpanel"]');
+   tabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+     tabs.forEach((t) => {
+      t.setAttribute("aria-selected", "false");
+      t.setAttribute("tabindex", "-1");
+      t.classList.remove("border-indigo-600","focus:ring-indigo-400","border-b-4","rounded-t-lg");
+      t.classList.add("border-transparent","hover:border-indigo-400");
+     });
+     tabPanels.forEach((panel) => { panel.hidden = true; });
+     tab.setAttribute("aria-selected", "true");
+     tab.setAttribute("tabindex", "0");
+     tab.classList.add("border-indigo-600","focus:ring-indigo-400","border-b-4","rounded-t-lg");
+     tab.classList.remove("border-transparent","hover:border-indigo-400");
+     const panelId = tab.getAttribute("aria-controls");
+     const panel = document.getElementById(panelId);
+     if (panel) { panel.hidden = false; panel.focus(); }
+    });
+   });
+   let tabFocus = 0;
+   tabs.forEach((tab, i) => {
+    tab.addEventListener("keydown", (e) => {
+     if (e.keyCode === 37 || e.keyCode === 39) {
+      tabs[tabFocus].setAttribute("tabindex", -1);
+      if (e.keyCode === 39) tabFocus = (tabFocus + 1) % tabs.length;
+      else if (e.keyCode === 37) tabFocus = (tabFocus - 1 + tabs.length) % tabs.length;
+      tabs[tabFocus].setAttribute("tabindex", 0);
+      tabs[tabFocus].focus();
+     }
+    });
+   });
+  </script>
+  <style>
+   @keyframes fadeIn { from {opacity: 0; transform: translateY(10px);} to {opacity: 1; transform: translateY(0);} }
+   .animate-fadeIn { animation: fadeIn 0.4s ease forwards; }
+  </style>
+ </body>
+</html>
